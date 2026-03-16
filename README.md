@@ -1,11 +1,3 @@
-<div align="center">
-  <img src="md/logo.png" width="120" height="120" />
-  <br />
-  <br />
-</div>
-
----
-
 ## 📋 About
 
 **TR - TÜRKÇE**
@@ -27,10 +19,6 @@ I built this website in a single day for a friend's project assignment, and it w
 ##
 
 <img src="md/20260316184520404.jpg" width="100%" style="border-radius: 8px;" />
-
-##
-
-<img src="md/20260310131950522.jpg" width="100%" style="border-radius: 8px;" />
 
 ##
 
