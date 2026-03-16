@@ -1,0 +1,102 @@
+.kintaro-navbar {
+  position: fixed;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: var(--navbar-z-index);
+  border-radius: 0 0 65px 65px;
+  width: 60%;
+  height: var(--navbar-height);
+  background: var(--kintaro-color-1-transparent);
+  backdrop-filter: blur(5px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 var(--kintaro-spacing-content-lg);
+}
+
+.kintaro-navbar-links {
+  display: flex;
+  align-items: center;
+  gap: var(--kintaro-gap-md);
+  position: relative;
+}
+
+.kintaro-navbar-links-item {
+  color: var(--kintaro-text-color-2);
+  font-size: var(--kintaro-font-sm);
+  transition: var(--kintaro-transition-1);
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+}
+
+.kintaro-navbar-links-item:hover {
+  color: var(--kintaro-text-color-1);
+}
+
+.kintaro-navbar-links-item.active-link {
+  color: var(--kintaro-text-color-1);
+}
+
+.more-toggle,
+.admin-toggle {
+  position: relative;
+  cursor: pointer;
+  color: var(--kintaro-text-color-2);
+  font-size: var(--kintaro-font-sm);
+  font-weight: 500;
+}
+
+.kintaro-more-menu,
+.kintaro-admin-menu {
+  position: absolute;
+  top: calc(100% + 1.5rem);
+  right: 0;
+  background: var(--kintaro-color-3);
+  padding: var(--kintaro-spacing-content-xs);
+  box-shadow: var(--kintaro-box-shadow);
+  border-radius: 12px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition: var(--kintaro-transition-1);
+  z-index: 1000;
+  min-width: 200px;
+}
+
+.kintaro-more-menu.visible,
+.kintaro-admin-menu.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.kintaro-more-menu .kintaro-profile-item,
+.kintaro-admin-menu .kintaro-profile-item {
+  width: 100%;
+}
+
+.kintaro-profile-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.8rem 1rem;
+  color: var(--kintaro-text-color-2);
+  text-decoration: none;
+  border-radius: 8px;
+  transition: var(--kintaro-transition-1);
+  font-size: var(--kintaro-font-sm);
+}
+
+.kintaro-profile-item:hover {
+  background: var(--kintaro-hover);
+}
+
+@media (max-width: 768px) {
+  .kintaro-navbar {
+    top: 0;
+    border-radius: 0;
+    width: 100%;
+  }
+}

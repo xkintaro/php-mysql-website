@@ -1,0 +1,32 @@
+.kintaro-footer {
+  width: 100%;
+  padding: var(--kintaro-spacing-content-lg);
+  background: var(--kintaro-color-1-transparent);
+  backdrop-filter: blur(5px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: var(--kintaro-gap-sm);
+  border-radius: 50% 50% 0 0;
+}
+
+.kintaro-footer-icons {
+  display: flex;
+  gap: var(--kintaro-gap-xs);
+}
+
+.kintaro-footer-icon {
+  color: var(--kintaro-text-color-1);
+  font-size: var(--kintaro-font-lg);
+  transition: var(--kintaro-transition-1);
+}
+
+.kintaro-footer-icon:hover {
+  color: var(--kintaro-accent-color-1);
+}
+
+.kintaro-footer-text {
+  color: var(--kintaro-text-color-2);
+  font-size: var(--kintaro-font-md);
+}
