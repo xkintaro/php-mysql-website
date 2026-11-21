@@ -2,19 +2,19 @@
   <img src="https://img.shields.io/badge/Language-English-blue?style=flat-square&logo=google-translate&logoColor=white" alt="English">
 </a>
 <a href="README-TR.md">
-  <img src="https://img.shields.io/badge/Dil-Türkçe-red?style=flat-square&logo=google-translate&logoColor=white" alt="Türkçe">
+  <img src="https://img.shields.io/badge/Language-Türkçe-red?style=flat-square&logo=google-translate&logoColor=white" alt="Türkçe">
 </a>
 
   <br />
   <br />
 
 <div align="center">
-  <img src="md/logo.png" width="120" height="120" />
+  <img src="md/mascot.png" width="120" height="120" />
   <br />
   <br />
 
   <p>
-    Game promotion website for a school project
+     A game promotion website built with PHP and MySQL for a school project.
   </p>
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
@@ -25,118 +25,101 @@
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)
 
   <p>
+    <a href="#info">Info</a> •
+    <a href="#about">About</a> •
     <a href="#features">Features</a> •
-    <a href="#tech">Technologies</a> •
-    <a href="#installation">Installation</a> •
-    <a href="#license">License</a> •
-    <a href="#gallery">Gallery</a>
+    <a href="#tech">Tech</a> •
+    <a href="#setup">Setup</a> •
+    <a href="#gallery">Gallery</a> •
+    <a href="#license">License</a>
   </p>
 
   <br />
   <br />
 </div>
 
-## 📋 About
+## <a id="info"></a> 📌 Info
 
-**MagaGame** is a simple school project developed to learn and implement basic web programming concepts (CRUD, Session management, database operations).
+The game names, cover images and descriptions in the sample data belong to their respective developers and publishers. They are used only as sample content for this school project.
 
-The project features a basic game promotion website template. Regular users can register and browse games, while users with admin privileges can add and remove content.
+## <a id="about"></a> 📋 About
 
-## ✨ Features <a id="features"></a>
+**MagaGame** is a simple school project I built to learn and practice basic web programming concepts such as CRUD operations, session management and database operations. It is a game promotion website where users can register and browse games, while admins can manage the content. The interface is in Turkish.
 
-The project is generally shaped around basic CRUD (Create, Read, Update, Delete) operations:
+## <a id="features"></a> ✨ Features
 
-### 👤 User Operations
+- **Registration and login**: Sign up and log in with a username and password. Passwords are stored as hashes.
+- **Profiles**: View your own profile and other users' profiles, and change your username, description and profile photo.
+- **Slider**: The home page shows the games in a slider that changes automatically.
+- **Game pages**: Browse the game list and open a game to see its image, price, category and description.
+- **Content management**: Admins can add games with images, edit them and delete them.
+- **Category management**: Admins can add, rename and delete game categories.
+- **User list**: Admins can see the registered users and their roles.
 
-- **Registration**: Register to the site with a username and password
-- **Login**: Log in with a username and password
-- **Profile View**: View own profile and other users' profiles
+## <a id="tech"></a> 🛠️ Tech
 
-### 🛡️ Admin Panel
+`PHP` · `MySQL` · `PDO` · `HTML` · `CSS` · `JavaScript` · `Font Awesome`
 
-*   **Content Management:** Adding games with images, updating prices/descriptions, and deleting them (`admin-contents.php`).
-*   **Category Management:** Adding and deleting new genres/categories for games (`admin-categories.php`).
-*   **User List:** Viewing users in the system and their roles (admin/user) (`admin-users.php`).
+## <a id="setup"></a> 🚀 Setup
 
-## <a id="tech"></a>🛠️ Technologies
+### Requirements
 
-- **PHP**: Backend programming language
-- **MySQL**: Relational database management system
-- **HTML5**: Page structure and semantic markup
-- **CSS3**: Styling and visual design
-- **JavaScript**: Client-side interactions
-
-## 🚀 Installation <a id="installation"></a>
-
-### Prerequisites
-
-- **XAMPP**: [XAMPP](https://www.apachefriends.org/)
-- **MySQL**: Comes bundled with XAMPP
+- **XAMPP** or another local server with PHP and MySQL: [https://www.apachefriends.org/](https://www.apachefriends.org/)
 
 ### Step-by-Step Installation
 
-1. **Clone the Repository**
+1. **Clone the repository**
 
-```bash
-git clone https://github.com/xkintaro/php-mysql-website.git
-```
+   ```bash
+   git clone https://github.com/xkintaro/php-mysql-website.git
+   cd php-mysql-website
+   ```
 
-2. **Deploy Files to the Server**
+2. **Copy the files to the server**
 
-Move the files inside the `site/` directory of the repository to your local server's root directory. (For XAMPP, inside the `htdocs` folder; for WAMP, inside the `www` folder)
+   Move the files inside the `site/` folder to your local server's root folder. For XAMPP this is the `htdocs` folder.
 
-3. **Create the Database**
+3. **Create the database**
 
-- Start **XAMPP** and run the **Apache** and **MySQL** services.
-- Go to `http://localhost/phpmyadmin` in your browser.
-- Click the **"New"** button in the left panel to create a new database named `magagamedatabase`.
-- Select the database you created and click on the **Import** tab.
-- Import the `magagamedatabase.sql` file located in the project.
+   - Start **Apache** and **MySQL** from the XAMPP control panel.
+   - Open [http://localhost/phpmyadmin](http://localhost/phpmyadmin) and create a new database named `magagamedatabase`.
+   - Select the database, open the **Import** tab and import the `magagamedatabase.sql` file.
 
-4. **Configure Connection Settings**
+4. **Check the connection settings**
 
-Edit the database connection settings in the `site/db.php` file to match your environment:
+   Update the settings in `site/db.php` if your environment is different:
 
-```
-$host = 'localhost';
-$dbname = 'magagamedatabase';
-$username = 'root';
-$password = '';
-```
+   ```php
+   $host = 'localhost';
+   $dbname = 'magagamedatabase';
+   $username = 'root';
+   $password = '';
+   ```
 
-> By default, the password for the MySQL root user in XAMPP is empty. If you have set a password, update the variables accordingly.
+   The MySQL root user has no password in XAMPP by default.
 
-5. **Access the Application**
-
-The website will be accessible at `http://localhost/`.
+Open the app at [http://localhost/](http://localhost/).
 
 ### Default Admin
 
-- Username: `admin` | Password: `123`
+- **Username**: `admin`
+- **Password**: `123`
 
-## 📄 License <a id="license"></a>
+## <a id="gallery"></a> 🖼️ Gallery
+
+<img src="md/20260316184519600.jpg" />
+
+<img src="md/20260316184520148.jpg" />
+
+<img src="md/20260316184520404.jpg" />
+
+<img src="md/20260316184520292.jpg" />
+
+<img src="md/20260316184520527.jpg" />
+
+## <a id="license"></a> 📄 License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
-## 🖼️ Gallery <a id="gallery"></a>
-
-<img src="md/20260316184519600.jpg" width="100%" />
-
-##
-
-<img src="md/20260316184520148.jpg" width="100%" />
-
-##
-
-<img src="md/20260316184520404.jpg" width="100%" />
-
-##
-
-<img src="md/20260316184520292.jpg" width="100%" />
-
-##
-
-<img src="md/20260316184520527.jpg" width="auto" />
 
 #
 

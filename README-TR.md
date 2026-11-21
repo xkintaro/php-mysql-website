@@ -2,19 +2,19 @@
   <img src="https://img.shields.io/badge/Language-English-blue?style=flat-square&logo=google-translate&logoColor=white" alt="English">
 </a>
 <a href="README-TR.md">
-  <img src="https://img.shields.io/badge/Dil-Türkçe-red?style=flat-square&logo=google-translate&logoColor=white" alt="Türkçe">
+  <img src="https://img.shields.io/badge/Language-Türkçe-red?style=flat-square&logo=google-translate&logoColor=white" alt="Türkçe">
 </a>
 
   <br />
   <br />
 
 <div align="center">
-  <img src="md/logo.png" width="120" height="120" />
+  <img src="md/mascot.png" width="120" height="120" />
   <br />
   <br />
 
   <p>
-    Okul projesi için oyun tanıtım sitesi
+     Okul projesi için PHP ve MySQL ile hazırlanmış bir oyun tanıtım sitesi.
   </p>
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
@@ -25,118 +25,101 @@
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)
 
   <p>
+    <a href="#info">Bilgilendirme</a> •
+    <a href="#about">Hakkında</a> •
     <a href="#features">Özellikler</a> •
     <a href="#tech">Teknolojiler</a> •
-    <a href="#installation">Kurulum</a> •
-    <a href="#license">Lisans</a> •
-    <a href="#gallery">Galeri</a>
+    <a href="#setup">Kurulum</a> •
+    <a href="#gallery">Galeri</a> •
+    <a href="#license">Lisans</a>
   </p>
 
   <br />
   <br />
 </div>
 
-## 📋 Hakkında
+## <a id="info"></a> 📌 Bilgilendirme
 
-**MagaGame**, temel web programlama konseptlerini (CRUD, Session yönetimi, veritabanı işlemleri) öğrenmek ve uygulamak amacıyla geliştirilmiş basit düzeyde bir okul projesidir. 
+Örnek verideki oyun adları, kapak görselleri ve açıklamalar ilgili geliştirici ve yayıncı firmalara aittir. Yalnızca bu okul projesinde örnek içerik olarak kullanılmıştır.
 
-Proje, temel bir oyun tanıtım sitesi şablonuna sahiptir. Standart kullanıcılar siteye kayıt olup oyunlara bakabilirken, admin yetkisine sahip kullanıcılar içerik ekleyip çıkarabilir.
+## <a id="about"></a> 📋 Hakkında
 
-## ✨ Özellikler <a id="features"></a>
+**MagaGame**, CRUD işlemleri, oturum yönetimi ve veritabanı işlemleri gibi temel web programlama konularını öğrenmek ve uygulamak için hazırladığım basit bir okul projesidir. Kullanıcıların kayıt olup oyunlara göz atabildiği, yöneticilerin ise içerikleri yönetebildiği bir oyun tanıtım sitesidir. Arayüz Türkçedir.
 
-Proje genel olarak temel CRUD (Create, Read, Update, Delete) işlemleri etrafında şekillenmiştir:
+## <a id="features"></a> ✨ Özellikler
 
-### 👤 Kullanıcı İşlemleri
+- **Kayıt ve giriş**: Kullanıcı adı ve şifreyle kayıt olun ve giriş yapın. Şifreler özetlenerek saklanır.
+- **Profiller**: Kendi profilinizi ve diğer kullanıcıların profillerini görüntüleyin, kullanıcı adınızı, açıklamanızı ve profil fotoğrafınızı değiştirin.
+- **Slider**: Ana sayfa, oyunları otomatik olarak değişen bir slider içinde gösterir.
+- **Oyun sayfaları**: Oyun listesine göz atın ve bir oyunu açarak görselini, fiyatını, kategorisini ve açıklamasını görün.
+- **İçerik yönetimi**: Yöneticiler görselli oyunlar ekleyebilir, bunları düzenleyebilir ve silebilir.
+- **Kategori yönetimi**: Yöneticiler oyun kategorileri ekleyebilir, yeniden adlandırabilir ve silebilir.
+- **Kullanıcı listesi**: Yöneticiler kayıtlı kullanıcıları ve rollerini görebilir.
 
-- **Kayıt Olma**: Kullanıcı adı ve şifre ile siteye kayıt olma
-- **Giriş Yapma**: Kullanıcı adı ve şifre ile oturum açma
-- **Profil Görüntüleme**: Kendi profilini ve diğer kullanıcıların profilini görüntüleme
+## <a id="tech"></a> 🛠️ Teknolojiler
 
-### 🛡️ Yönetim Paneli
+`PHP` · `MySQL` · `PDO` · `HTML` · `CSS` · `JavaScript` · `Font Awesome`
 
-*   **İçerik Yönetimi:** Sisteme resimli oyun ekleme, fiyat/açıklama güncelleme ve silme (`admin-contents.php`).
-*   **Kategori Yönetimi:** Oyunlar için yeni tür/kategori ekleme ve silme (`admin-categories.php`).
-*   **Kullanıcı Listesi:** Sistemdeki kullanıcıları ve yetkilerini (admin/user) görme (`admin-users.php`).
-
-## <a id="tech"></a>🛠️ Teknolojiler
-
-- **PHP**: Backend programlama dili
-- **MySQL**: İlişkisel veritabanı yönetim sistemi
-- **HTML5**: Sayfa yapısı ve semantik işaretleme
-- **CSS3**: Stil ve görsel tasarım
-- **JavaScript**: İstemci taraflı etkileşimler
-
-## 🚀 Kurulum <a id="installation"></a>
+## <a id="setup"></a> 🚀 Kurulum
 
 ### Gereksinimler
 
-- **XAMPP**: [XAMPP](https://www.apachefriends.org/)
-- **MySQL**: XAMPP ile birlikte gelir
+- **XAMPP** veya PHP ve MySQL içeren başka bir yerel sunucu: [https://www.apachefriends.org/](https://www.apachefriends.org/)
 
 ### Adım Adım Kurulum
 
-1. **Depoyu Klonlayın**
+1. **Depoyu klonlayın**
 
-```bash
-git clone https://github.com/xkintaro/php-mysql-website.git
-```
+   ```bash
+   git clone https://github.com/xkintaro/php-mysql-website.git
+   cd php-mysql-website
+   ```
 
-2. **Dosyaları Sunucuya Atın**
+2. **Dosyaları sunucuya kopyalayın**
 
-Deponun içerisindeki `site/` klasöründeki dosyaları, yerel sunucunuzun kök dizinine atın. (XAMPP için `htdocs`, WAMP için `www` klasörü içine)
+   `site/` klasöründeki dosyaları yerel sunucunuzun kök klasörüne taşıyın. XAMPP için bu klasör `htdocs` klasörüdür.
 
-3. **Veritabanını Oluşturun**
+3. **Veritabanını oluşturun**
 
-- **XAMPP**'ı başlatın ve **Apache** ile **MySQL** servislerini çalıştırın.
-- Tarayıcınızda `http://localhost/phpmyadmin` adresine gidin.
-- Sol panelden **"Yeni"** butonuna tıklayarak `magagamedatabase` adında yeni bir veritabanı oluşturun.
-- Oluşturduğunuz veritabanını seçin ve **import** sekmesine tıklayın.
-- Projede bulunan `magagamedatabase.sql` dosyasını içeri aktarın.
+   - XAMPP kontrol panelinden **Apache** ve **MySQL** servislerini başlatın.
+   - [http://localhost/phpmyadmin](http://localhost/phpmyadmin) adresini açın ve `magagamedatabase` adında yeni bir veritabanı oluşturun.
+   - Veritabanını seçin, **İçe Aktar** sekmesini açın ve `magagamedatabase.sql` dosyasını içe aktarın.
 
-4. **Bağlantı Ayarlarını Yapılandırın**
+4. **Bağlantı ayarlarını kontrol edin**
 
-`site/db.php` dosyasındaki bağlantı veritabanı bağlantısını kendi ortamınıza göre düzenleyin:
+   Ortamınız farklıysa `site/db.php` dosyasındaki ayarları güncelleyin:
 
-```
-$host = 'localhost';
-$dbname = 'magagamedatabase';
-$username = 'root';
-$password = '';
-```
+   ```php
+   $host = 'localhost';
+   $dbname = 'magagamedatabase';
+   $username = 'root';
+   $password = '';
+   ```
 
-> Varsayılan olarak XAMPP'ın MySQL root kullanıcısının şifresi boştur. Eğer şifre belirlediyseniz `Password=` alanını güncelleyin.
+   XAMPP'te MySQL root kullanıcısının varsayılan olarak şifresi yoktur.
 
-5. **Uygulamaya Erişin**
+Uygulamayı şu adreste açın: [http://localhost/](http://localhost/).
 
-Websitesi otomatik olarak `http://localhost/` adresinde görünecektir.
+### Varsayılan Yönetici
 
-### Varsayılan Admin
+- **Kullanıcı adı**: `admin`
+- **Şifre**: `123`
 
-- Kullanıcı adı: `admin` | Şifre: `123`
+## <a id="gallery"></a> 🖼️ Galeri
 
-## 📄 Lisans <a id="license"></a>
+<img src="md/20260316184519600.jpg" />
 
-Bu proje MIT Lisansı ile lisanslanmıştır. Detaylar için [LICENSE](LICENSE) dosyasını inceleyebilirsiniz.
+<img src="md/20260316184520148.jpg" />
 
-## 🖼️ Galeri <a id="gallery"></a>
+<img src="md/20260316184520404.jpg" />
 
-<img src="md/20260316184519600.jpg" width="100%" />
+<img src="md/20260316184520292.jpg" />
 
-##
+<img src="md/20260316184520527.jpg" />
 
-<img src="md/20260316184520148.jpg" width="100%" />
+## <a id="license"></a> 📄 Lisans
 
-##
-
-<img src="md/20260316184520404.jpg" width="100%" />
-
-##
-
-<img src="md/20260316184520292.jpg" width="100%" />
-
-##
-
-<img src="md/20260316184520527.jpg" width="auto" />
+Bu proje MIT Lisansı altında lisanslanmıştır. Detaylar için [LICENSE](LICENSE) dosyasına bakabilirsiniz.
 
 #
 
