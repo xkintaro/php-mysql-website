@@ -9,7 +9,7 @@
   <br />
 
 <div align="center">
-  <img src="md/mascot.png" width="120" height="120" />
+  <img src="readme-assets/readme-logo.png" width="120" height="120" />
   <br />
   <br />
 
@@ -58,7 +58,18 @@
 
 ## <a id="tech"></a> 🛠️ Teknolojiler
 
-`PHP` · `MySQL` · `PDO` · `HTML` · `CSS` · `JavaScript` · `Font Awesome`
+### Frontend
+
+- `HTML`: sayfa yapısı
+- `CSS`: stil
+- `JavaScript`: slider ve gezinme çubuğu davranışı
+- `Font Awesome`: simgeler
+
+### Backend
+
+- `PHP`: sunucu tarafı sayfalar ve yönetim panelleri
+- `PDO`: veritabanı erişimi
+- `MySQL`: oyunların, kategorilerin ve kullanıcıların depolanması
 
 ## <a id="setup"></a> 🚀 Kurulum
 
@@ -107,15 +118,15 @@ Uygulamayı şu adreste açın: [http://localhost/](http://localhost/).
 
 ## <a id="gallery"></a> 🖼️ Galeri
 
-<img src="md/20260316184519600.jpg" />
+<img src="readme-assets/gallery/01.jpg" />
 
-<img src="md/20260316184520148.jpg" />
+<img src="readme-assets/gallery/02.jpg" />
 
-<img src="md/20260316184520404.jpg" />
+<img src="readme-assets/gallery/03.jpg" />
 
-<img src="md/20260316184520292.jpg" />
+<img src="readme-assets/gallery/04.jpg" />
 
-<img src="md/20260316184520527.jpg" />
+<img src="readme-assets/gallery/05.jpg" />
 
 ## <a id="license"></a> 📄 Lisans
 
@@ -124,5 +135,5 @@ Bu proje MIT Lisansı altında lisanslanmıştır. Detaylar için [LICENSE](LICE
 #
 
 <p align="center">
-  <sub>❤️ Developed by "Mustafa TAŞAL" (kintaro)</sub>
+  <sub>❤️ Mustafa TAŞAL (kintaro)</sub>
 </p>

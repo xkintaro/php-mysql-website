@@ -9,7 +9,7 @@
   <br />
 
 <div align="center">
-  <img src="md/mascot.png" width="120" height="120" />
+  <img src="readme-assets/readme-logo.png" width="120" height="120" />
   <br />
   <br />
 
@@ -58,7 +58,18 @@ The game names, cover images and descriptions in the sample data belong to their
 
 ## <a id="tech"></a> 🛠️ Tech
 
-`PHP` · `MySQL` · `PDO` · `HTML` · `CSS` · `JavaScript` · `Font Awesome`
+### Frontend
+
+- `HTML`: page structure
+- `CSS`: styling
+- `JavaScript`: slider and navigation bar behavior
+- `Font Awesome`: icons
+
+### Backend
+
+- `PHP`: server side pages and admin panels
+- `PDO`: database access
+- `MySQL`: storage for games, categories and users
 
 ## <a id="setup"></a> 🚀 Setup
 
@@ -107,15 +118,15 @@ Open the app at [http://localhost/](http://localhost/).
 
 ## <a id="gallery"></a> 🖼️ Gallery
 
-<img src="md/20260316184519600.jpg" />
+<img src="readme-assets/gallery/01.jpg" />
 
-<img src="md/20260316184520148.jpg" />
+<img src="readme-assets/gallery/02.jpg" />
 
-<img src="md/20260316184520404.jpg" />
+<img src="readme-assets/gallery/03.jpg" />
 
-<img src="md/20260316184520292.jpg" />
+<img src="readme-assets/gallery/04.jpg" />
 
-<img src="md/20260316184520527.jpg" />
+<img src="readme-assets/gallery/05.jpg" />
 
 ## <a id="license"></a> 📄 License
 
@@ -124,5 +135,5 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 #
 
 <p align="center">
-  <sub>❤️ Developed by "Mustafa TAŞAL" (kintaro)</sub>
+  <sub>❤️ Mustafa TAŞAL (kintaro)</sub>
 </p>
